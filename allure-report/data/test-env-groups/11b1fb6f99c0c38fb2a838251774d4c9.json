@@ -1,0 +1,1 @@
+{"id":"11b1fb6f99c0c38fb2a838251774d4c9","fullName":"UrlLab.IntegrationTests:UrlLab.IntegrationTests.UsrProductEntityEventListenerIntegrationTests.UpdatingProduct_RecalculatesLinkedUserCount()","name":"Product update recalculates the linked User count","status":"passed","testResultsByEnv":{"default":"344ec1229a2e2d3d8874f7b4657998a3"}}

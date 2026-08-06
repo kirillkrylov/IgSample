@@ -1,0 +1,8 @@
+{
+  "Packages": [
+    "UrlLab"
+  ],
+  "ApplicationVersion": "10.0.0",
+  "IgnorePackages": [],
+  "ExternalPackages": []
+}

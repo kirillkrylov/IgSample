@@ -1,0 +1,19 @@
+<Project>
+    <ItemGroup Condition="'$(PkgPath)' != ''">
+        <Compile Remove="$(PkgPath)/UrlLab/Assemblies/**" />
+        <Compile Remove="$(PkgPath)/UrlLab/Data/**" />
+        <Compile Remove="$(PkgPath)/UrlLab/SqlScripts/**" />
+        <Compile Remove="$(PkgPath)/UrlLab/Schemas\**" />
+        <Compile Remove="$(PkgPath)/UrlLab/Resources/**" />
+        <EmbeddedResource Remove="$(PkgPath)/UrlLab/Assemblies/**" />
+        <EmbeddedResource Remove="$(PkgPath)/UrlLab/Data/**" />
+        <EmbeddedResource Remove="$(PkgPath)/UrlLab/SqlScripts/**" />
+        <EmbeddedResource Remove="$(PkgPath)/UrlLab/Schemas/**" />
+        <EmbeddedResource Remove="$(PkgPath)/UrlLab/Resources/**" />
+        <None Remove="$(PkgPath)/UrlLab/Assemblies/**" />
+        <None Remove="$(PkgPath)/UrlLab/Data/**" />
+        <None Remove="$(PkgPath)/UrlLab/SqlScripts/**" />
+        <None Remove="$(PkgPath)/UrlLab/Schemas/**" />
+        <None Remove="$(PkgPath)/UrlLab/Resources/**" />
+    </ItemGroup>
+</Project>

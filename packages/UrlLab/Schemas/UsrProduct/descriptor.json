@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "fac89ea6-b310-4620-b4b4-bbbcc8673686",
+    "Name": "UsrProduct",
+    "ModifiedOnUtc": "\/Date(1786046260000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Product",
+    "DependsOn": []
+  }
+}

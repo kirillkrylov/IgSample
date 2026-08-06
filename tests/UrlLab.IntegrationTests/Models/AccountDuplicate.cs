@@ -1,0 +1,60 @@
+#pragma warning disable CS8618, // Non-nullable field is uninitialized.
+
+using ATF.Repository;
+using ATF.Repository.Attributes;
+using System;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+using System.ComponentModel.DataAnnotations;
+
+namespace UrlLab.IntegrationTests.Models {
+	[ExcludeFromCodeCoverage]
+	[Schema("AccountDuplicate")]
+	public class AccountDuplicate: BaseModel {
+
+		#region Schema Columns
+
+		[SchemaProperty("CreatedOn")]
+		public DateTime CreatedOn { get; set; }
+
+		[SchemaProperty("CreatedBy")]
+		public Guid CreatedById { get; set; }
+
+		[LookupProperty("CreatedBy")]
+		public virtual Contact CreatedBy { get; set; }
+
+		[SchemaProperty("ModifiedOn")]
+		public DateTime ModifiedOn { get; set; }
+
+		[SchemaProperty("ModifiedBy")]
+		public Guid ModifiedById { get; set; }
+
+		[LookupProperty("ModifiedBy")]
+		public virtual Contact ModifiedBy { get; set; }
+
+		[SchemaProperty("Entity1")]
+		public Guid Entity1Id { get; set; }
+
+		[LookupProperty("Entity1")]
+		public virtual Account Entity1 { get; set; }
+
+		[SchemaProperty("Entity2")]
+		public Guid Entity2Id { get; set; }
+
+		[LookupProperty("Entity2")]
+		public virtual Account Entity2 { get; set; }
+
+		[SchemaProperty("StatusOfDuplicate")]
+		public Guid StatusOfDuplicateId { get; set; }
+
+		[LookupProperty("StatusOfDuplicate")]
+		public virtual DuplicateStatus StatusOfDuplicate { get; set; }
+
+		[SchemaProperty("ProcessListeners")]
+		public int ProcessListeners { get; set; }
+
+		#endregion
+
+	}
+}
+#pragma warning restore CS8618 // Non-nullable field is uninitialized.

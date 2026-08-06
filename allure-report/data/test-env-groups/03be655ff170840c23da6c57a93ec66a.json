@@ -1,0 +1,1 @@
+{"id":"03be655ff170840c23da6c57a93ec66a","fullName":"UrlLab.IntegrationTests:UrlLab.IntegrationTests.UsrUserEntityEventListenerIntegrationTests.UpdatingUserName_RecalculatesProductCountWithoutLoop()","name":"User listener ignores its calculated-field update","status":"passed","testResultsByEnv":{"default":"fae09ed3638e3b83f5ede1a5353eef96"}}

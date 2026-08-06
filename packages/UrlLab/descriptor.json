@@ -1,0 +1,20 @@
+﻿{
+  "Descriptor": {
+    "UId": "17d789dc-a468-4192-9932-6afb8782b8d9",
+    "PackageVersion": "0.1.0",
+    "Name": "UrlLab",
+    "Type": 1,
+    "InstallBehavior": 1,
+    "ModifiedOnUtc": "\/Date(1786040690000)\/",
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UrlLab.csproj",
+    "DependsOn": [
+      {
+        "UId": "3a71e376-9ac3-3049-c62b-9c43b9abe054",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtCoreBase",
+        "Type": 1
+      }
+    ]
+  }
+}
