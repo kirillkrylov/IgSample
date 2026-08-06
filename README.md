@@ -39,15 +39,15 @@ Set `ClioEnvironment` to the name of a registered local Clio environment.
 
 The test reads the environment URL, framework type, and authentication settings from the local Clio configuration. Do not put credentials in this repository.
 
-## Restore local Creatio dependencies
+## Download local Creatio dependencies
 
-The `.application/` directory is intentionally not committed because it contains local Creatio dependency files. Before building the package or running tests, restore the workspace from a registered Clio environment:
+The `.application/` directory is intentionally not committed because it contains local Creatio dependency files. Before building the package or running tests, download the required configuration from a registered Clio environment:
 
 ```powershell
-clio restorew -e <environment-name>
+clio dconf -e <environment-name>
 ```
 
-This restores the editable package dependencies and the target-framework inputs required by the workspace. Replace `<environment-name>` with your own locally registered Clio environment.
+This downloads the libraries, assemblies, and package binaries into `.application/`. Replace `<environment-name>` with your own locally registered Clio environment.
 
 ## Run the integration tests
 
